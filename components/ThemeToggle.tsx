@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { Moon, Sun } from "lucide-react";
 
-/** Bascule clair / sombre. Le choix est mémorisé ; sans choix, on suit le réglage de l'appareil. */
+/** Bascule clair / sombre. Clair par défaut ; le mode sombre n est activé que si le visiteur le choisit (choix mémorisé). */
 export default function ThemeToggle() {
   const [dark, setDark] = useState(false);
 
