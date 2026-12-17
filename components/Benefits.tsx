@@ -9,21 +9,21 @@ const icons: Record<Benefit["icon"], LucideIcon> = {
 };
 
 const tones: Record<Benefit["icon"], string> = {
-  map: "bg-brand/15 text-brand",
-  globe: "bg-brand/15 text-brand",
-  star: "bg-amber/20 text-[#B45309]",
-  qr: "bg-brand/15 text-brand",
+  map: "bg-brand/15 text-brand dark:bg-brand/25 dark:text-brand-light",
+  globe: "bg-brand/15 text-brand dark:bg-brand/25 dark:text-brand-light",
+  star: "bg-amber/20 text-[#B45309] dark:text-amber",
+  qr: "bg-brand/15 text-brand dark:bg-brand/25 dark:text-brand-light",
 };
 
 function BenefitCard({ b, className }: { b: Benefit; className: string }) {
   const Icon = icons[b.icon];
   return (
-    <article className={`rounded-3xl bg-tint p-6 ${className}`}>
+    <article className={`rounded-3xl bg-tint dark:bg-night-card p-6 ${className}`}>
       <span className={`flex h-10 w-10 items-center justify-center rounded-xl ${tones[b.icon]}`}>
         <Icon className="h-5 w-5" aria-hidden />
       </span>
-      <h3 className="mt-5 font-display text-lg font-bold leading-snug text-ink">{b.title}</h3>
-      <p className="mt-2 text-sm leading-relaxed text-slate-600">{b.text}</p>
+      <h3 className="mt-5 font-display text-lg font-bold leading-snug text-ink dark:text-white">{b.title}</h3>
+      <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">{b.text}</p>
     </article>
   );
 }
@@ -34,10 +34,10 @@ export default function Benefits() {
   return (
     <section id="avantages" className="mx-auto max-w-[1100px] px-5 py-20 md:py-28">
       <div className="text-center">
-        <h2 className="mx-auto max-w-xl font-display text-3xl font-bold leading-tight tracking-tight text-ink md:text-4xl">
+        <h2 className="mx-auto max-w-xl font-display text-3xl font-bold leading-tight tracking-tight text-ink dark:text-white md:text-4xl">
           Tout ce qu’il vous faut. Rien de superflu.
         </h2>
-        <p className="mx-auto mt-3 max-w-md text-sm text-slate-500">
+        <p className="mx-auto mt-3 max-w-md text-sm text-slate-500 dark:text-slate-400">
           Un pack pensé pour être trouvé, inspirer confiance et recevoir des avis, sans jargon.
         </p>
       </div>
@@ -56,7 +56,7 @@ export default function Benefits() {
                 <Star key={i} className="h-5 w-5 text-amber" fill="currentColor" />
               ))}
             </div>
-            <p className="mt-2 text-[11px] text-slate-500">Votre affiche, prête à imprimer</p>
+            <p className="mt-2 text-[11px] text-slate-500 dark:text-slate-400">Votre affiche, prête à imprimer</p>
           </div>
         </div>
 

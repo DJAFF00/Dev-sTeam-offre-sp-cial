@@ -26,7 +26,7 @@ export default function SafeImage({ src, alt, className = "", fallbackLabel }: S
       <div
         role="img"
         aria-label={alt}
-        className={`flex flex-col items-center justify-center gap-2 bg-slate-100 text-slate-400 ${className}`}
+        className={`flex flex-col items-center justify-center gap-2 bg-slate-100 text-slate-400 dark:bg-night dark:text-slate-500 ${className}`}
       >
         <ImageOff className="h-6 w-6" aria-hidden />
         <span className="px-3 text-center text-xs">{fallbackLabel ?? alt}</span>

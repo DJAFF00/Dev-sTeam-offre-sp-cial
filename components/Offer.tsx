@@ -7,7 +7,7 @@ export default function Offer() {
 
   return (
     <div className="mx-auto max-w-[1000px] px-3 md:px-5">
-      <section id="offre" className="rounded-[2rem] bg-ink">
+      <section id="offre" className="rounded-[2rem] bg-ink dark:border dark:border-night-line dark:bg-night-card">
         <div className="grid items-center gap-8 px-6 py-12 md:grid-cols-[1fr_auto] md:gap-12 md:px-12 md:py-14">
           <div className="text-center md:max-w-sm md:text-left">
             <h2 className="font-display text-2xl font-bold leading-tight tracking-tight text-white md:text-3xl">

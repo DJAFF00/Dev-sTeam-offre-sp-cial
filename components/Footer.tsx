@@ -7,7 +7,7 @@ export default function Footer() {
   const { brand, whatsapp, footer, nav } = siteData;
 
   return (
-    <footer className="mt-20 rounded-t-[2rem] bg-ink text-slate-300">
+    <footer className="mt-20 rounded-t-[2rem] bg-ink dark:bg-night-card text-slate-300">
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-12 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <Logo light />

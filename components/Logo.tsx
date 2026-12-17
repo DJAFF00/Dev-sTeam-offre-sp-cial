@@ -14,7 +14,7 @@ export default function Logo({ light = false }: { light?: boolean }) {
       </span>
       <span
         className={`font-display text-lg font-extrabold tracking-tight ${
-          light ? "text-white" : "text-ink"
+          light ? "text-white" : "text-ink dark:text-white"
         }`}
       >
         {siteData.brand.name}

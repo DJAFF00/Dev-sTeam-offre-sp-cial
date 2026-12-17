@@ -1,6 +1,7 @@
 import type { Config } from "tailwindcss";
 
 const config: Config = {
+  darkMode: "class",
   content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}"],
   theme: {
     extend: {
@@ -11,6 +12,7 @@ const config: Config = {
         line: "#E5E7EB",
         brand: { DEFAULT: "#7C5CE8", dark: "#5B3DD0", light: "#B7A4FF" },
         tint: "#F5F4FB",
+        night: { DEFAULT: "#0D0B16", card: "#171330", line: "#2B2650" },
         amber: { DEFAULT: "#F59E0B" },
       },
       fontFamily: {

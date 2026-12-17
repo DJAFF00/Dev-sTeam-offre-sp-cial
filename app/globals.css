@@ -18,6 +18,13 @@ body {
   outline-offset: 3px;
 }
 
+html.dark { color-scheme: dark; }
+
+html.dark body {
+  background: #0d0b16;
+  color: #e5e7eb;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { animation: none !important; transition: none !important; }
