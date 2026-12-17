@@ -2,7 +2,6 @@ import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Benefits from "@/components/Benefits";
 import Portfolio from "@/components/Portfolio";
-import Team from "@/components/Team";
 import Offer from "@/components/Offer";
 import HowItWorks from "@/components/HowItWorks";
 import CtaBand from "@/components/CtaBand";
@@ -17,7 +16,6 @@ export default function Home() {
         <Hero />
         <Benefits />
         <Portfolio />
-        <Team />
         <Offer />
         <HowItWorks />
         <CtaBand />

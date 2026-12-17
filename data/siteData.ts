@@ -71,7 +71,6 @@ export const siteData = {
   nav: [
     { label: "Avantages", href: "#avantages" },
     { label: "Nos Réalisations", href: "#realisations" },
-    { label: "L’Équipe", href: "#equipe" },
     { label: "L’Offre Fêtes", href: "#offre" },
   ],
 
@@ -167,6 +166,8 @@ export const siteData = {
     ] as PortfolioProject[],
   },
 
+  /* Section équipe désactivée (non affichée). Pour la remettre : importer <Team /> dans app/page.tsx
+     et ajouter le lien { label: "L’Équipe", href: "#equipe" } dans `nav`. */
   team: {
     title: "Trois développeurs passionnés dédiés à votre visibilité en ligne.",
     subtitle:
@@ -260,6 +261,6 @@ export const siteData = {
   },
 
   footer: {
-    description: "Trois développeurs web à Cotonou, au service de la visibilité des entreprises béninoises.",
+    description: "Fiche Google, site web et avis clients pour les entreprises du Bénin, depuis Cotonou.",
   },
 };

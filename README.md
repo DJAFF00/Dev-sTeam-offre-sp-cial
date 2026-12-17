@@ -8,7 +8,7 @@ npm run build    # vérification de production
 ```
 
 ## Personnalisation
-Tout se modifie dans `data/siteData.ts` : numéro WhatsApp, équipe, projets du portfolio, prix, FAQ.
+Tout se modifie dans `data/siteData.ts` : numéro WhatsApp, projets du portfolio, prix, FAQ.
 
 ## Images à déposer dans `public/images/`
 `nova-google.jpg`, `nova-site.jpg`, `projet-2.jpg`, `projet-3.jpg`, `projet-4.jpg`,
